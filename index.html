@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notary House Negócios Imobiliários | Imóveis à venda e administração em São Paulo desde 1987</title>
+<meta name="claude:search" content="Site institucional de imobiliária e administradora de imóveis com vitrine de imóveis para alugar e vender, filtros de busca, ficha do imóvel e formulários de contato. Visual azul-marinho e dourado. Também apresenta serviços jurídicos em direito imobiliário.">
+<meta name="description" content="Notary House: administração de imóveis, locação, venda e assessoria jurídica em direito imobiliário desde 1987. Veja imóveis disponíveis e fale com um especialista.">
+<link rel="icon" href="logo.png">
+<link rel="canonical" href="https://www.notaryhouse.com.br/">
+<meta property="og:title" content="Notary House Negócios Imobiliários — desde 1987">
+<meta property="og:description" content="Administração de imóveis, locação, venda e advocacia imobiliária.">
+<meta property="og:url" content="https://www.notaryhouse.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["RealEstateAgent", "LegalService"],
+  "name": "Notary House Negócios Imobiliários",
+  "url": "https://www.notaryhouse.com.br",
+  "foundingDate": "1987",
+  "logo": "https://www.notaryhouse.com.br/logo.png",
+  "image": "https://www.notaryhouse.com.br/logo.png",
+  "description": "Administração de bens imóveis, imobiliária de locação e venda em São Paulo e assessoria jurídica especializada em direito imobiliário.",
+  "telephone": "+55-00-00000-0000",
+  "email": "fabricio.notary@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua John Harrison, 299, sala 1101",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "areaServed": "São Paulo"
+}
+</script>
+<style>
+:root{
+  --navy:#13233f; --navy-2:#1d3358; --gold:#b38b4d; --gold-2:#d7b47a;
+  --cream:#f7f4ee; --ink:#1c1c1c; --muted:#5d6472; --line:#e4dfd4; --white:#fff;
+  --radius:14px; --shadow:0 10px 30px rgba(19,35,63,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.2;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;border-radius:999px;padding:13px 24px;font-weight:600;font-size:15px;text-decoration:none;transition:.2s}
+.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#9c7740}
+.btn-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+section{padding:84px 0}
+.section-head{max-width:640px;margin-bottom:40px}
+.section-head h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+.section-head p{color:var(--muted)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(13,24,44,.97);backdrop-filter:blur(6px);border-bottom:1px solid rgba(179,139,77,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:96px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.logo-img{height:84px;width:auto;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));transition:transform .25s}
+header.small .logo-img{transform:scale(.85)}
+.logo-mark{width:42px;height:42px;border:1.5px solid var(--gold);border-radius:10px;display:grid;place-items:center;font-family:Georgia,serif;color:var(--gold-2);font-size:18px;letter-spacing:.02em}
+.logo b{display:block;font-family:Georgia,serif;font-size:18px;font-weight:600;letter-spacing:.02em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-2)}
+.menu{display:flex;gap:28px;list-style:none}
+.menu a{color:#dfe5ef;text-decoration:none;font-size:14.5px}.menu a:hover{color:#fff}
+.nav .btn{padding:10px 18px;font-size:14px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{background:radial-gradient(ellipse at 80% 40%,#24406e 0%,transparent 55%),linear-gradient(135deg,#13233f 0%,#0b1527 70%);color:#fff;padding:80px 0 130px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;border:1px solid rgba(179,139,77,.25);border-radius:50%}
+.hero:before{content:"";position:absolute;right:-40px;top:-40px;width:320px;height:320px;border:1px solid rgba(179,139,77,.18);border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;position:relative;z-index:1}
+.emblem{justify-self:center;width:min(360px,80%);filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+.hero-stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.hero-stats b{display:block;font-family:Georgia,serif;font-size:30px;color:var(--gold-2);line-height:1}
+.hero-stats span{font-size:13px;color:#aab6c9}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,58px);max-width:760px;margin-bottom:18px}
+.hero h1 em{color:var(--gold-2);font-style:normal}
+.hero p.lead{font-size:18px;color:#c9d2e0;max-width:600px;margin-bottom:30px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.since{display:inline-block;border:1px solid rgba(215,180,122,.5);color:var(--gold-2);padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:22px;letter-spacing:.05em}
+
+/* search */
+.search{position:relative;margin-top:-56px;z-index:5}
+.search-box{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;align-items:end}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.field select,.field input,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff;font-family:inherit;color:var(--ink)}
+.field textarea{min-height:96px;resize:vertical}
+
+/* listings */
+#imoveis{background:var(--cream)}
+.tabs{display:flex;gap:8px;margin-bottom:26px;flex-wrap:wrap;align-items:center}
+.sort{margin-left:auto;padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff}
+.count{color:var(--muted);font-size:14px;margin-bottom:14px}
+.tab{border:1px solid var(--line);background:#fff;padding:9px 18px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600;color:var(--muted)}
+.tab.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.05);border:1px solid #ece6da;cursor:pointer;transition:.2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.photo{aspect-ratio:4/3;background:linear-gradient(135deg,#1d3358,#13233f);position:relative;display:grid;place-items:center;color:var(--gold-2);overflow:hidden}
+.photo .ph{display:flex;flex-direction:column;align-items:center;gap:8px;font-family:Georgia,serif;font-size:15px;letter-spacing:.04em;opacity:.85}
+.photo .ph svg{width:44px;height:44px;stroke:var(--gold-2);fill:none;stroke-width:1.4}
+.card:hover .photo img{transform:scale(1.05)}
+.photo img{transition:transform .4s}
+.nfotos{position:absolute;right:12px;bottom:12px;background:rgba(13,24,44,.75);color:#fff;font-size:12px;padding:4px 9px;border-radius:6px}
+.price-tag{position:absolute;left:12px;bottom:12px;background:rgba(13,24,44,.88);color:#fff;font-weight:700;padding:6px 12px;border-radius:8px;font-size:15px}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.badge{position:absolute;top:12px;left:12px;background:var(--navy);color:#fff;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:6px;text-transform:uppercase;letter-spacing:.06em}
+.badge.venda{background:var(--gold)}
+.badge.destaque{left:auto;right:12px;background:#fff;color:var(--navy)}
+.card-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:18px;margin-bottom:4px}
+.loc{color:var(--muted);font-size:14px;margin-bottom:12px}
+.specs{display:flex;gap:16px;font-size:13.5px;color:var(--muted);margin-bottom:14px;flex-wrap:wrap;padding-top:12px;border-top:1px solid #f0ebe1}
+.specs span{display:inline-flex;align-items:center;gap:5px}
+.specs svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.8}
+.price{font-size:22px;font-weight:700;color:var(--navy);margin-top:auto}
+.price small{font-size:13px;font-weight:500;color:var(--muted)}
+.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);background:#fff;border-radius:var(--radius)}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.service{border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.service .ico{width:48px;height:48px;border-radius:12px;background:var(--cream);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.service h3{font-size:19px;margin-bottom:8px}
+.service p{color:var(--muted);font-size:14.5px}
+
+/* legal */
+.legal{background:var(--navy);color:#dfe5ef}
+.legal h2{color:#fff}
+.legal .section-head p{color:#b9c4d6}
+.legal-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.legal ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.legal li{padding-left:22px;position:relative;font-size:15px}
+.legal li:before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:2px;background:var(--gold)}
+.legal-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:30px}
+.legal-card h3{color:#fff;margin-bottom:10px}
+
+/* owners */
+.owners{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.checks{list-style:none;margin:20px 0 0}
+.checks li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid var(--line)}
+.checks li:before{content:"✓";position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--cream);color:var(--gold);display:grid;place-items:center;font-weight:700;font-size:13px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.form-card h3{margin-bottom:16px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-grid .full{grid-column:1/-1}
+.form-msg{margin-top:12px;font-size:14px;font-weight:600}
+.form-msg.ok{color:#1f7a4a}.form-msg.err{color:#b23b3b}
+.lgpd{font-size:12px;color:var(--muted);margin-top:10px}
+
+/* about */
+#sobre{background:var(--cream)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat{background:#fff;border-radius:var(--radius);padding:26px}
+.stat b{display:block;font-family:Georgia,serif;font-size:38px;color:var(--gold);line-height:1}
+.stat span{color:var(--muted);font-size:14px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.contact-info p{margin-bottom:14px}
+.contact-info strong{display:block;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+
+footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,18,32,.7);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:860px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.modal-close{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:20px;cursor:pointer;z-index:2}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
+.gallery .photo{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9}
+.gwrap{position:relative}.gallery .photo{aspect-ratio:3/2;background:#0d182c}.gallery .photo img{object-fit:contain}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:28px;line-height:1;cursor:pointer;color:var(--navy)}
+.gnav.prev{left:12px}.gnav.next{right:12px}
+.gcount{position:absolute;bottom:12px;right:12px;background:rgba(13,24,44,.8);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
+.modal-body{padding:26px 28px 30px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.modal-body h3{font-size:24px;margin-bottom:4px}
+.desc{color:var(--muted);margin:14px 0;white-space:pre-line}
+.costs{font-size:14px;color:var(--muted)}
+.costs div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0}
+
+.wa{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:60}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr}.emblem{width:220px;order:-1}
+  .logo-img{height:64px}.nav{height:84px}
+  .grid{grid-template-columns:1fr 1fr}.services{grid-template-columns:1fr 1fr}
+  .search-box{grid-template-columns:1fr 1fr}
+  .legal-grid,.owners,.about,.contact,.gwrap{position:relative}.gallery .photo{aspect-ratio:3/2;background:#0d182c}.gallery .photo img{object-fit:contain}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:28px;line-height:1;cursor:pointer;color:var(--navy)}
+.gnav.prev{left:12px}.gnav.next{right:12px}
+.gcount{position:absolute;bottom:12px;right:12px;background:rgba(13,24,44,.8);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
+.modal-body{grid-template-columns:1fr}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:18px 22px;gap:14px}
+  .menu.open{display:flex}.burger{display:block}.nav .btn{display:none}
+}
+@media(max-width:600px){
+  .grid,.services,.legal ul,.form-grid,.stats{grid-template-columns:1fr}
+  .search-box{grid-template-columns:1fr}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="Notary House — início">
+      <img src="logo.png" alt="Notary House Negócios Imobiliários — CRECI J-8186" class="logo-img">
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#imoveis">Imóveis</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#juridico">Jurídico</a></li>
+      <li><a href="#proprietarios">Proprietários</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a class="btn btn-gold" href="#contato">Fale conosco</a>
+    <button class="burger" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="since">DESDE 1987 · CRECI 08186-J</span>
+      <h1>Seu patrimônio cuidado por quem entende de <em>imóveis e de direito</em>.</h1>
+      <p class="lead">Administração de bens imóveis, locação, compra e venda em São Paulo, com assessoria jurídica especializada em direito imobiliário. Tudo em um só lugar.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#imoveis">Ver imóveis disponíveis</a>
+        <a class="btn btn-line" href="#proprietarios">Quero alugar ou vender meu imóvel</a>
+      </div>
+      <div class="hero-stats">
+        <div><b id="anos2">39</b><span>anos de mercado</span></div>
+        <div><b id="qtd">27</b><span>imóveis disponíveis</span></div>
+        <div><b>3 em 1</b><span>imobiliária, administração e jurídico</span></div>
+      </div>
+    </div>
+    <img class="emblem" src="logo.png" alt="Notary House Negócios Imobiliários">
+  </div>
+</section>
+
+<div class="wrap search">
+  <form class="search-box" onsubmit="event.preventDefault();applySearch();document.getElementById('imoveis').scrollIntoView()">
+    <div class="field"><label for="s-fin">Finalidade</label>
+      <select id="s-fin"><option value="">Alugar ou comprar</option><option value="Locação">Alugar</option><option value="Venda">Comprar</option></select></div>
+    <div class="field"><label for="s-tipo">Tipo</label>
+      <select id="s-tipo"><option value="">Todos</option></select></div>
+    <div class="field"><label for="s-bairro">Bairro</label>
+      <select id="s-bairro"><option value="">Todos</option></select></div>
+    <div class="field"><label for="s-q">Ref. ou palavra</label>
+      <input id="s-q" placeholder="Ex.: NH-012, garagem"></div>
+    <button class="btn btn-navy" type="submit">Buscar</button>
+  </form>
+</div>
+
+<section id="imoveis">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Imóveis disponíveis</div>
+      <h2>Encontre o imóvel certo</h2>
+      <p>Todos os imóveis são administrados por nós, com documentação conferida pela nossa equipe jurídica.</p>
+    </div>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-f="">Todos</button>
+      <button class="tab" data-f="Locação">Para alugar</button>
+      <button class="tab" data-f="Venda">À venda</button>
+      <select class="sort" id="sort" aria-label="Ordenar"><option value="">Destaques primeiro</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option><option value="area">Maior área</option></select>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="grid" id="grid"></div>
+    <p class="note" id="sourceNote"></p>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">O que fazemos</div>
+      <h2>Soluções completas para proprietários, inquilinos e compradores</h2>
+    </div>
+    <div class="services">
+      <div class="service"><div class="ico">🏢</div><h3>Administração de imóveis</h3><p>Cobrança de aluguel, repasse ao proprietário, pagamento de condomínio e IPTU, vistorias e manutenção.</p></div>
+      <div class="service"><div class="ico">🔑</div><h3>Locação</h3><p>Divulgação, seleção e análise cadastral de inquilinos, contrato e garantias locatícias.</p></div>
+      <div class="service"><div class="ico">🤝</div><h3>Compra e venda</h3><p>Avaliação de mercado, divulgação, negociação e acompanhamento até a escritura.</p></div>
+      <div class="service"><div class="ico">⚖️</div><h3>Jurídico imobiliário</h3><p>Advogado especialista em direito imobiliário para contratos, regularização e disputas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="legal" id="juridico">
+  <div class="wrap legal-grid">
+    <div>
+      <div class="section-head">
+        <div class="eyebrow">Assessoria jurídica</div>
+        <h2>Advocacia especializada em direito imobiliário</h2>
+        <p>Segurança jurídica em cada etapa, da análise de documentos à solução de conflitos.</p>
+      </div>
+      <ul>
+        <li>Contratos de locação e compra e venda</li>
+        <li>Ações de despejo e cobrança</li>
+        <li>Revisional e renovatória de aluguel</li>
+        <li>Usucapião e regularização</li>
+        <li>Inventário e partilha de imóveis</li>
+        <li>Due diligence e análise de matrícula</li>
+        <li>Questões condominiais</li>
+        <li>Distratos e rescisões</li>
+      </ul>
+    </div>
+    <div class="legal-card">
+      <h3>Precisa de orientação?</h3>
+      <p style="margin-bottom:20px">Conte rapidamente o seu caso e retornaremos para agendar um atendimento.</p>
+      <a class="btn btn-gold" href="#contato" onclick="setAssunto('Assessoria jurídica')">Solicitar atendimento</a>
+      <p style="font-size:12.5px;margin-top:18px;color:#93a0b5">OAB/UF nº 000.000 — substitua pelos dados reais.</p>
+    </div>
+  </div>
+</section>
+
+<section id="proprietarios">
+  <div class="wrap owners">
+    <div>
+      <div class="eyebrow">Para proprietários</div>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:12px">Deixe seu imóvel com quem administra desde 1987</h2>
+      <p style="color:var(--muted)">Cuidamos de tudo para você receber o aluguel em dia, sem dor de cabeça.</p>
+      <ul class="checks">
+        <li>Repasse do aluguel na data combinada</li>
+        <li>Análise criteriosa do inquilino</li>
+        <li>Contratos elaborados por advogado especialista</li>
+        <li>Pagamento de condomínio e IPTU</li>
+        <li>Prestação de contas mensal</li>
+      </ul>
+    </div>
+    <form class="form-card lead-form" data-origem="Captação de imóvel">
+      <h3>Cadastre seu imóvel</h3>
+      <div class="form-grid">
+        <div class="field full"><label>Nome</label><input name="nome" required></div>
+        <div class="field"><label>WhatsApp</label><input name="telefone" required inputmode="tel"></div>
+        <div class="field"><label>E-mail</label><input name="email" type="email"></div>
+        <div class="field"><label>Quero</label><select name="interesse"><option>Alugar meu imóvel</option><option>Vender meu imóvel</option><option>Administração completa</option></select></div>
+        <div class="field"><label>Bairro do imóvel</label><input name="bairro"></div>
+        <div class="field full"><label>Sobre o imóvel</label><textarea name="mensagem" placeholder="Tipo, tamanho, valor pretendido..."></textarea></div>
+      </div>
+      <button class="btn btn-gold" style="margin-top:16px;width:100%;justify-content:center" type="submit">Quero uma avaliação gratuita</button>
+      <p class="lgpd">Usamos seus dados apenas para retornar o seu contato.</p>
+      <div class="form-msg"></div>
+    </form>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">Sobre nós</div>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Tradição e segurança jurídica desde 1987</h2>
+      <p style="color:var(--muted);margin-bottom:14px">A Notary House nasceu em 1987 com o propósito de administrar o patrimônio imobiliário de seus clientes com seriedade e transparência.</p>
+      <p style="color:var(--muted)">Somos uma das poucas imobiliárias com advogado especialista em direito imobiliário na própria equipe, o que significa contratos mais seguros e soluções rápidas quando surgem problemas.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="anos">39</b><span>anos de mercado</span></div>
+      <div class="stat"><b>1987</b><span>ano de fundação</span></div>
+      <div class="stat"><b>3 em 1</b><span>administração, imobiliária e jurídico</span></div>
+      <div class="stat"><b>CRECI</b><span>08186-J-SP</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap contact">
+    <div class="contact-info">
+      <div class="eyebrow">Contato</div>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:22px">Fale com a Notary House</h2>
+      <p><strong>WhatsApp</strong><a id="waText" href="#">(00) 00000-0000</a></p>
+      <p><strong>E-mail</strong><a href="mailto:fabricio.notary@gmail.com">fabricio.notary@gmail.com</a></p>
+      <p><strong>Endereço</strong>Rua John Harrison, 299, 11º andar, sala 1101 — Lapa — São Paulo/SP</p>
+      <p><strong>Horário</strong>Segunda a sexta, 9h às 18h</p>
+    </div>
+    <form class="form-card lead-form" data-origem="Contato do site">
+      <h3>Envie uma mensagem</h3>
+      <div class="form-grid">
+        <div class="field full"><label>Nome</label><input name="nome" required></div>
+        <div class="field"><label>WhatsApp</label><input name="telefone" required inputmode="tel"></div>
+        <div class="field"><label>E-mail</label><input name="email" type="email"></div>
+        <div class="field full"><label>Assunto</label>
+          <select name="interesse" id="assunto"><option>Quero alugar um imóvel</option><option>Quero comprar um imóvel</option><option>Quero alugar ou vender meu imóvel</option><option>Administração de imóveis</option><option>Assessoria jurídica</option><option>Outro</option></select></div>
+        <div class="field full"><label>Mensagem</label><textarea name="mensagem"></textarea></div>
+      </div>
+      <button class="btn btn-navy" style="margin-top:16px;width:100%;justify-content:center" type="submit">Enviar</button>
+      <p class="lgpd">Usamos seus dados apenas para retornar o seu contato.</p>
+      <div class="form-msg"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div style="display:flex;align-items:center;gap:14px"><img src="logo.png" alt="" style="height:54px"><span>© <span id="ano"></span> Notary House Negócios Imobiliários · CRECI 08186-J-SP · desde 1987</span></div>
+    <div><a href="#imoveis">Imóveis</a> · <a href="#juridico">Jurídico</a> · <a href="#contato">Contato</a></div>
+  </div>
+</footer>
+
+<!-- Modal do imóvel -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()" aria-label="Fechar">×</button>
+    <div class="gwrap"><div class="gallery" id="m-gallery"></div><button class="gnav prev" onclick="gal(-1)" aria-label="Foto anterior">‹</button><button class="gnav next" onclick="gal(1)" aria-label="Próxima foto">›</button><span class="gcount" id="m-count"></span></div>
+    <div class="modal-body">
+      <div>
+        <div class="eyebrow" id="m-ref"></div>
+        <h3 id="m-title"></h3>
+        <div class="loc" id="m-loc"></div>
+        <div class="specs" id="m-specs"></div>
+        <div class="desc" id="m-desc"></div>
+        <div class="costs" id="m-costs"></div>
+      </div>
+      <form class="form-card lead-form" data-origem="Interesse em imóvel" style="box-shadow:none">
+        <div class="price" id="m-price" style="margin-bottom:14px"></div>
+        <input type="hidden" name="imovel" id="m-imovel">
+        <div class="field" style="margin-bottom:10px"><label>Nome</label><input name="nome" required></div>
+        <div class="field" style="margin-bottom:10px"><label>WhatsApp</label><input name="telefone" required inputmode="tel"></div>
+        <div class="field" style="margin-bottom:10px"><label>E-mail</label><input name="email" type="email"></div>
+        <input type="hidden" name="interesse" value="Agendar visita">
+        <button class="btn btn-gold" style="width:100%;justify-content:center" type="submit">Quero agendar uma visita</button>
+        <a class="btn btn-navy" id="m-wa" style="width:100%;justify-content:center;margin-top:10px" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <div class="form-msg"></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<a class="wa" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8s1.9-.8 2.2-1.5.3-1.4.2-1.5-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ===================== CONFIGURAÇÃO =====================
+   1) WHATSAPP: só números, com 55 + DDD. Ex.: 5511987654321
+   2) CRM_URL: cole aqui o endereço do Apps Script (veja LEIA-ME).
+      Enquanto estiver vazio, o site mostra os imóveis de exemplo
+      abaixo e os formulários abrem o WhatsApp.
+=========================================================== */
+const CONFIG = {
+  WHATSAPP: "5500000000000",
+  CRM_URL: ""
+};
+
+/* Os imóveis ficam no arquivo imoveis.json (ou na planilha do CRM, quando ligado). */
+
+let IMOVEIS = [], filtroTab = "";
+const $ = id => document.getElementById(id);
+const brl = v => Number(v||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fotosDe = i => String(i.fotos||"").split(/[\n,]+/).map(s=>s.trim()).filter(Boolean);
+const waLink = msg => `https://wa.me/${CONFIG.WHATSAPP}?text=${encodeURIComponent(msg)}`;
+
+const IC={
+ area:'<svg viewBox="0 0 24 24"><path d="M3 9V3h6M21 15v6h-6M3 3l7 7M21 21l-7-7"/></svg>',
+ bed:'<svg viewBox="0 0 24 24"><path d="M3 18V7M3 13h18v5M21 13a3 3 0 0 0-3-3h-7v3M7 11.5a1.5 1.5 0 1 0 0-.01"/></svg>',
+ bath:'<svg viewBox="0 0 24 24"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM6 12V5a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/></svg>',
+ car:'<svg viewBox="0 0 24 24"><path d="M5 16V11l2-5h10l2 5v5M3 16h18M7 19v-3M17 19v-3M7.5 13h.01M16.5 13h.01"/></svg>',
+ house:'<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5"/></svg>'
+};
+function photoHTML(src, extra="", tipo=""){
+  return `<div class="photo">${src?`<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:`<div class="ph">${IC.house}<span>${esc(tipo||"Notary House")}</span><small style="font-family:inherit;font-size:12px;opacity:.7">Fotos em breve</small></div>`}${extra}</div>`;
+}
+function specsHTML(i){
+  return [i.area&&[IC.area,`${i.area} m²`],+i.quartos&&[IC.bed,`${i.quartos} dorm.`],+i.banheiros&&[IC.bath,`${i.banheiros} banh.`],+i.vagas&&[IC.car,`${i.vagas} vaga${i.vagas>1?"s":""}`]].filter(Boolean).map(([ic,t])=>`<span>${ic}${esc(t)}</span>`).join("");
+}
+
+async function carregar(){
+  if(CONFIG.CRM_URL){
+    try{
+      const r = await fetch(CONFIG.CRM_URL+"?acao=imoveis");
+      const d = await r.json();
+      IMOVEIS = (d.imoveis||[]).filter(i=>String(i.status||"Disponível").toLowerCase().startsWith("dispon"));
+      $("sourceNote").textContent = "";
+    }catch(e){ IMOVEIS = []; $("sourceNote").textContent="Não foi possível carregar os imóveis agora."; }
+  } else {
+    try{ IMOVEIS = await fetch("imoveis.json").then(r=>r.json()); $("sourceNote").textContent=""; }
+    catch(e){ IMOVEIS = []; $("sourceNote").textContent="Não foi possível carregar os imóveis agora."; }
+  }
+  const uniq = k => [...new Set(IMOVEIS.map(i=>i[k]).filter(Boolean))].sort();
+  uniq("tipo").forEach(t=>$("s-tipo").insertAdjacentHTML("beforeend",`<option>${esc(t)}</option>`));
+  uniq("bairro").forEach(b=>$("s-bairro").insertAdjacentHTML("beforeend",`<option>${esc(b)}</option>`));
+  $("qtd").textContent = IMOVEIS.length;
+  render();
+}
+
+function render(){
+  const fin = filtroTab || $("s-fin").value, tipo=$("s-tipo").value, bairro=$("s-bairro").value, q=$("s-q").value.trim().toLowerCase();
+  const lista = IMOVEIS.filter(i =>
+    (!fin || i.finalidade===fin || (fin==="Locação" && +i.aluguel>0)) && (!tipo || i.tipo===tipo) && (!bairro || i.bairro===bairro) &&
+    (!q || JSON.stringify(i).toLowerCase().includes(q))
+  ).sort((a,b)=>{const s=$("sort").value;
+    if(s==="asc")return a.valor-b.valor; if(s==="desc")return b.valor-a.valor; if(s==="area")return b.area-a.area;
+    return (String(b.destaque).toLowerCase()==="sim")-(String(a.destaque).toLowerCase()==="sim");});
+  $("count").textContent = `${lista.length} imóve${lista.length===1?"l":"is"} encontrado${lista.length===1?"":"s"}`;
+  $("grid").innerHTML = lista.length ? lista.map((i)=>{
+    const idx = IMOVEIS.indexOf(i);
+    const venda = i.finalidade==="Venda";
+    const ambos = venda && +i.aluguel>0;
+    const badges = `<span class="badge ${venda?"venda":""}">${ambos?"Venda ou aluguel":venda?"Venda":"Aluguel"}</span>${String(i.destaque).toLowerCase()==="sim"?'<span class="badge destaque">Destaque</span>':""}`;
+    return `<article class="card" onclick="abrir(${idx})">
+      ${photoHTML(fotosDe(i)[0], badges+`<span class="price-tag">${brl(i.valor)}${venda?"":"/mês"}${ambos?` <small style="font-weight:500;opacity:.85">· aluguel ${brl(i.aluguel)}/mês</small>`:""}</span>${fotosDe(i).length>1?`<span class="nfotos">${fotosDe(i).length} fotos</span>`:""}`, i.tipo)}
+      <div class="card-body">
+        <h3>${esc(i.titulo)}</h3>
+        <div class="loc">${esc(i.bairro)}${i.cidade?" · "+esc(i.cidade):""} · Ref. ${esc(i.ref)}</div>
+        <div class="specs">${specsHTML(i)}</div>
+        <div class="price"><small>${+i.condominio?"Cond. "+brl(i.condominio):"Cond. isento"}${+i.iptu?" · IPTU "+brl(i.iptu):""}</small></div>
+      </div></article>`;
+  }).join("") : `<div class="empty">Nenhum imóvel encontrado com esses filtros. <a href="#contato">Fale conosco</a> que buscamos para você.</div>`;
+}
+function applySearch(){ filtroTab=""; document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.f==="")); render(); }
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active")); t.classList.add("active");
+  filtroTab=t.dataset.f; $("s-fin").value=""; render();
+});
+
+function abrir(idx){
+  const i = IMOVEIS[idx], venda = i.finalidade==="Venda", fotos = fotosDe(i);
+  $("m-gallery").innerHTML = (fotos.length?fotos:[""]).map(f=>photoHTML(f,"",i.tipo)).join("");
+  $("m-gallery").scrollLeft=0; $("m-count").textContent = `1 / ${Math.max(fotos.length,1)}`;
+  document.querySelectorAll(".gnav").forEach(b=>b.style.display=fotos.length>1?"":"none");
+  $("m-ref").textContent = `Ref. ${i.ref} · ${venda?"Venda":"Locação"}`;
+  $("m-title").textContent = i.titulo;
+  $("m-loc").textContent = [i.bairro,i.cidade].filter(Boolean).join(" · ");
+  $("m-specs").innerHTML = specsHTML(i);
+  $("m-desc").textContent = i.descricao||"";
+  const tot = venda ? 0 : (+i.valor||0)+(+i.condominio||0)+(+i.iptu||0);
+  $("m-costs").innerHTML = venda
+    ? (+i.iptu?`<div><span>IPTU (mês)</span><span>${brl(i.iptu)}</span></div>`:"")+(+i.condominio?`<div><span>Condomínio</span><span>${brl(i.condominio)}</span></div>`:"")
+    : `<div><span>Aluguel</span><span>${brl(i.valor)}</span></div><div><span>Condomínio</span><span>${brl(i.condominio)}</span></div><div><span>IPTU (mês)</span><span>${brl(i.iptu)}</span></div><div><b>Total</b><b>${brl(tot)}</b></div>`;
+  $("m-price").innerHTML = brl(i.valor)+(venda?"":" <small>/mês</small>")+(venda&&+i.aluguel>0?`<div style="font-size:16px;margin-top:4px">ou aluguel de ${brl(i.aluguel)} <small>/mês</small></div>`:"");
+  $("m-imovel").value = `${i.ref} — ${i.titulo}`;
+  $("m-wa").href = waLink(`Olá! Tenho interesse no imóvel ${i.ref} (${i.titulo}) que vi no site.`);
+  $("modal").classList.add("open"); document.body.style.overflow="hidden";
+}
+function gal(d){const g=$("m-gallery"),w=g.clientWidth,n=g.children.length;let k=Math.round(g.scrollLeft/w)+d;k=(k+n)%n;g.scrollTo({left:k*w,behavior:"smooth"});}
+$("m-gallery").addEventListener("scroll",()=>{const g=$("m-gallery");$("m-count").textContent=`${Math.round(g.scrollLeft/g.clientWidth)+1} / ${g.children.length}`;},{passive:true});
+function closeModal(){ $("modal").classList.remove("open"); document.body.style.overflow=""; }
+document.addEventListener("keydown",e=>{ if(!$("modal").classList.contains("open"))return; if(e.key==="Escape") closeModal(); if(e.key==="ArrowRight") gal(1); if(e.key==="ArrowLeft") gal(-1); });
+function setAssunto(v){ $("assunto").value=v; }
+
+/* Envio dos formulários para o CRM (planilha) */
+document.querySelectorAll(".lead-form").forEach(form=>{
+  form.addEventListener("submit", async e=>{
+    e.preventDefault();
+    const msg = form.querySelector(".form-msg"), btn = form.querySelector("button[type=submit]");
+    const dados = Object.fromEntries(new FormData(form).entries());
+    dados.origem = form.dataset.origem; dados.pagina = location.href;
+    if(!CONFIG.CRM_URL){
+      const txt = `Olá! Sou ${dados.nome}. ${dados.interesse||""} ${dados.imovel||""} ${dados.bairro||""} ${dados.mensagem||""}`.replace(/\s+/g," ");
+      window.open(waLink(txt),"_blank"); return;
+    }
+    btn.disabled = true; msg.className="form-msg"; msg.textContent="Enviando...";
+    try{
+      await fetch(CONFIG.CRM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(dados)});
+      msg.className="form-msg ok"; msg.textContent="Recebemos seu contato! Retornaremos em breve.";
+      form.reset();
+    }catch(err){
+      msg.className="form-msg err"; msg.innerHTML=`Não foi possível enviar. <a href="${waLink("Olá! Quero falar com a Notary House.")}" target="_blank">Chame no WhatsApp</a>.`;
+    }
+    btn.disabled=false;
+  });
+});
+
+$("waFloat").href = waLink("Olá! Vim pelo site da Notary House.");
+$("waText").href = waLink("Olá! Vim pelo site da Notary House.");
+$("ano").textContent = new Date().getFullYear();
+$("anos").textContent = $("anos2").textContent = new Date().getFullYear()-1987;
+$("sort").onchange = render;
+addEventListener("scroll",()=>document.querySelector("header").classList.toggle("small",scrollY>60),{passive:true});
+carregar();
+</script>
+</body>
+</html>
