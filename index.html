@@ -637,7 +637,9 @@ function rota(){
   const t={inicio:"Notary House Negócios Imobiliários | Imóveis à venda e administração em São Paulo desde 1987",imoveis:"Imóveis à venda e para alugar | Notary House",servicos:"Serviços | Notary House",juridico:"Jurídico imobiliário | Notary House",proprietarios:"Para proprietários | Notary House",sobre:"Sobre nós | Notary House",equipe:"Equipe | Notary House",contato:"Contato | Notary House"};
   document.title=t[v];
 }
+if("scrollRestoration" in history) history.scrollRestoration="manual";
 addEventListener("hashchange",()=>{rota();setTimeout(()=>window.scrollTo(0,0),0)});
+addEventListener("load",()=>{window.scrollTo(0,0);setTimeout(()=>window.scrollTo(0,0),50);setTimeout(()=>window.scrollTo(0,0),300)});
 rota();
 </script>
 </body>
