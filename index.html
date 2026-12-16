@@ -23,8 +23,8 @@
   "logo": "https://www.notaryhouse.com.br/logo.png",
   "image": "https://www.notaryhouse.com.br/logo.png",
   "description": "Administração de bens imóveis, imobiliária de locação e venda em São Paulo e assessoria jurídica especializada em direito imobiliário.",
-  "telephone": "+55-00-00000-0000",
-  "email": "fabricio.notary@gmail.com",
+  "telephone": ["+55-11-97555-1515", "+55-11-99668-5607"],
+  "email": "adm@notaryhouse.com.br",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Rua John Harrison, 299, sala 1101",
@@ -225,6 +225,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
       <li><a href="#juridico">Jurídico</a></li>
       <li><a href="#proprietarios">Proprietários</a></li>
       <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#equipe">Equipe</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
     <a class="btn btn-gold" href="#contato">Fale conosco</a>
@@ -323,7 +324,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
       <h3>Precisa de orientação?</h3>
       <p style="margin-bottom:20px">Conte rapidamente o seu caso e retornaremos para agendar um atendimento.</p>
       <a class="btn btn-gold" href="#contato" onclick="setAssunto('Assessoria jurídica')">Solicitar atendimento</a>
-      <p style="font-size:12.5px;margin-top:18px;color:#93a0b5">OAB/UF nº 000.000 — substitua pelos dados reais.</p>
+      <p style="font-size:13.5px;margin-top:18px;color:#c9d2e0">Responsável: <b style="color:#fff">Dra. Glauce Maria Pereira Palese</b>, advogada especialista em direito imobiliário.</p>
     </div>
   </div>
 </section>
@@ -376,13 +377,33 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </div>
 </section>
 
+
+<section id="equipe" style="padding-top:0;background:var(--cream)">
+<style>
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.member{background:#fff;border-radius:var(--radius);padding:26px;display:flex;gap:16px;align-items:center;border:1px solid #ece6da}
+.avatar{flex:none;width:58px;height:58px;border-radius:50%;background:var(--navy);color:var(--gold-2);display:grid;place-items:center;font-family:Georgia,serif;font-size:20px}
+.member b{display:block;color:var(--navy);font-size:16px;line-height:1.3}
+.member span{color:var(--muted);font-size:14px}
+@media(max-width:860px){.team{grid-template-columns:1fr}}
+</style>
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:24px"><div class="eyebrow">Nossa equipe</div><h2>Quem cuida do seu imóvel</h2></div>
+    <div class="team">
+      <div class="member"><div class="avatar">DN</div><div><b>Divino Notário Pereira</b><span>Corretor de imóveis</span></div></div>
+      <div class="member"><div class="avatar">GP</div><div><b>Glauce Maria Pereira Palese</b><span>Advogada especialista em direito imobiliário</span></div></div>
+      <div class="member"><div class="avatar">LR</div><div><b>Luiz Rogério Palese</b><span>Corretor de imóveis</span></div></div>
+    </div>
+  </div>
+</section>
 <section id="contato">
   <div class="wrap contact">
     <div class="contact-info">
       <div class="eyebrow">Contato</div>
       <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:22px">Fale com a Notary House</h2>
-      <p><strong>WhatsApp</strong><a id="waText" href="#">(00) 00000-0000</a></p>
-      <p><strong>E-mail</strong><a href="mailto:fabricio.notary@gmail.com">fabricio.notary@gmail.com</a></p>
+      <p><strong>WhatsApp</strong><a id="waText" href="#">(11) 97555-1515</a></p>
+      <p><strong>Telefones</strong>(11) 97555-1515 · (11) 99668-5607</p>
+      <p><strong>E-mail</strong><a href="mailto:adm@notaryhouse.com.br">adm@notaryhouse.com.br</a></p>
       <p><strong>Endereço</strong>Rua John Harrison, 299, 11º andar, sala 1101 — Lapa — São Paulo/SP</p>
       <p><strong>Horário</strong>Segunda a sexta, 9h às 18h</p>
     </div>
@@ -451,7 +472,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
       abaixo e os formulários abrem o WhatsApp.
 =========================================================== */
 const CONFIG = {
-  WHATSAPP: "5500000000000",
+  WHATSAPP: "5511975551515",
   CRM_URL: ""
 };
 
