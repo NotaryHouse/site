@@ -42,7 +42,10 @@
   --radius:14px; --shadow:0 10px 30px rgba(19,35,63,.10);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:auto}
+[data-v]{display:none}[data-v].on{display:block}.wrap.search[data-v].on{display:block}
+body.no-hero .search{margin-top:40px}
+.page-top{padding-top:56px}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.2;font-weight:600}
 a{color:inherit}
@@ -69,7 +72,7 @@ header.small .logo-img{height:120px}
 .logo b{display:block;font-family:Georgia,serif;font-size:18px;font-weight:600;letter-spacing:.02em}
 .logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-2)}
 .menu{display:flex;gap:26px;list-style:none;align-items:center}
-.menu a:not(.btn){color:#e8edf5;text-decoration:none;font-size:16px;font-weight:500}.menu a:hover{color:#fff}
+.menu a:not(.btn){color:#e8edf5;text-decoration:none;font-size:16px;font-weight:500}.menu a:not(.btn):hover,.menu a.ativo:not(.btn){color:var(--gold-2)}
 .nav .btn{padding:10px 18px;font-size:14px;color:#fff}
 .burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
 
@@ -230,7 +233,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
       <li><a onclick="document.getElementById('hdr').classList.remove('open')" href="#juridico">Jurídico</a></li>
       <li><a onclick="document.getElementById('hdr').classList.remove('open')" href="#proprietarios">Proprietários</a></li>
     </ul>
-    <a href="#" class="logo" aria-label="Notary House — início"><img src="logo.svg" alt="Notary House Negócios Imobiliários — CRECI J-8186" class="logo-img"></a>
+    <a href="#inicio" class="logo" aria-label="Notary House — início"><img src="logo.svg" alt="Notary House Negócios Imobiliários — CRECI J-8186" class="logo-img"></a>
     <ul class="menu mr">
       <li><a onclick="document.getElementById('hdr').classList.remove('open')" href="#sobre">Sobre</a></li>
       <li><a onclick="document.getElementById('hdr').classList.remove('open')" href="#equipe">Equipe</a></li>
@@ -241,7 +244,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </div>
 </header>
 
-<section class="hero">
+<section class="hero" data-v="inicio">
   <div class="wrap hero-grid">
     <div>
       <span class="since">DESDE 1987 · CRECI 08186-J</span>
@@ -260,8 +263,8 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </div>
 </section>
 
-<div class="wrap search">
-  <form class="search-box" onsubmit="event.preventDefault();applySearch();document.getElementById('imoveis').scrollIntoView()">
+<div class="wrap search" data-v="inicio imoveis">
+  <form class="search-box" onsubmit="event.preventDefault();applySearch();location.hash='imoveis'">
     <div class="field"><label for="s-fin">Finalidade</label>
       <select id="s-fin"><option value="">Alugar ou comprar</option><option value="Locação">Alugar</option><option value="Venda">Comprar</option></select></div>
     <div class="field"><label for="s-tipo">Tipo</label>
@@ -274,7 +277,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </form>
 </div>
 
-<section id="imoveis">
+<section id="imoveis" data-v="inicio imoveis">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Imóveis disponíveis</div>
@@ -293,7 +296,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </div>
 </section>
 
-<section id="servicos">
+<section id="servicos" data-v="servicos">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">O que fazemos</div>
@@ -308,7 +311,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </div>
 </section>
 
-<section class="legal" id="juridico">
+<section class="legal" id="juridico" data-v="juridico">
   <div class="wrap legal-grid">
     <div>
       <div class="section-head">
@@ -328,15 +331,22 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
       </ul>
     </div>
     <div class="legal-card">
-      <h3>Precisa de orientação?</h3>
-      <p style="margin-bottom:20px">Conte rapidamente o seu caso e retornaremos para agendar um atendimento.</p>
-      <a class="btn btn-gold" href="#contato" onclick="setAssunto('Assessoria jurídica')">Solicitar atendimento</a>
-      <p style="font-size:13.5px;margin-top:18px;color:#c9d2e0">Responsável: <b style="color:#fff">Dra. Glauce Maria Pereira Palese</b>, advogada especialista em direito imobiliário.</p>
+      <div style="display:flex;gap:16px;align-items:center;margin-bottom:16px">
+        <div style="flex:none;width:64px;height:64px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:22px;color:var(--gold-2)">GP</div>
+        <div><h3 style="margin:0">Dra. Glauce M. Pereira Palese</h3><span style="color:var(--gold-2);font-size:14px">Advogada · OAB/SP 224.200</span></div>
+      </div>
+      <p style="margin-bottom:14px">Mais de <b style="color:#fff">25 anos de experiência</b> na advocacia imobiliária, com vasta atuação em:</p>
+      <ul style="grid-template-columns:1fr;margin-bottom:22px">
+        <li>Contratos imobiliários de compra e venda</li>
+        <li>Ações cíveis do direito imobiliário</li>
+        <li>Divisão de bens e inventário</li>
+      </ul>
+      <a class="btn btn-gold" href="#contato" onclick="setAssunto('Assessoria jurídica')">Agendar atendimento</a>
     </div>
   </div>
 </section>
 
-<section id="proprietarios">
+<section id="proprietarios" data-v="proprietarios">
   <div class="wrap owners">
     <div>
       <div class="eyebrow">Para proprietários</div>
@@ -367,7 +377,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
   </div>
 </section>
 
-<section id="sobre">
+<section id="sobre" data-v="sobre">
   <div class="wrap about">
     <div>
       <div class="eyebrow">Sobre nós</div>
@@ -385,7 +395,7 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
 </section>
 
 
-<section id="equipe" style="padding-top:0;background:var(--cream)">
+<section id="equipe" data-v="sobre equipe" style="background:var(--cream)">
 <style>
 .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .member{background:#fff;border-radius:var(--radius);padding:26px;display:flex;gap:16px;align-items:center;border:1px solid #ece6da}
@@ -398,12 +408,12 @@ footer{background:#0d182c;color:#93a0b5;padding:40px 0;font-size:14px}
     <div class="section-head" style="margin-bottom:24px"><div class="eyebrow">Nossa equipe</div><h2>Quem cuida do seu imóvel</h2></div>
     <div class="team">
       <div class="member"><div class="avatar">DN</div><div><b>Divino Notário Pereira</b><span>Corretor de imóveis</span></div></div>
-      <div class="member"><div class="avatar">GP</div><div><b>Glauce Maria Pereira Palese</b><span>Advogada especialista em direito imobiliário</span></div></div>
+      <div class="member"><div class="avatar">GP</div><div><b>Glauce Maria Pereira Palese</b><span>Advogada · OAB/SP 224.200 · mais de 25 anos em direito imobiliário</span></div></div>
       <div class="member"><div class="avatar">LR</div><div><b>Luiz Rogério Palese</b><span>Corretor de imóveis</span></div></div>
     </div>
   </div>
 </section>
-<section id="contato">
+<section id="contato" data-v="contato">
   <div class="wrap contact">
     <div class="contact-info">
       <div class="eyebrow">Contato</div>
@@ -610,6 +620,22 @@ $("anos").textContent = $("anos2").textContent = new Date().getFullYear()-1987;
 $("sort").onchange = render;
 addEventListener("scroll",()=>document.querySelector("header").classList.toggle("small",scrollY>60),{passive:true});
 carregar();
+
+/* Navegação: cada aba abre a sua própria página */
+const VIEWS=["inicio","imoveis","servicos","juridico","proprietarios","sobre","equipe","contato"];
+function rota(){
+  let v=location.hash.slice(1); if(!VIEWS.includes(v)) v="inicio";
+  document.querySelectorAll("[data-v]").forEach(s=>s.classList.toggle("on", s.dataset.v.split(" ").includes(v)));
+  document.body.classList.toggle("no-hero", v!=="inicio");
+  document.querySelectorAll(".menu a[href^='#']").forEach(a=>a.classList.toggle("ativo", a.getAttribute("href")==="#"+v));
+  $("hdr").classList.remove("open");
+  closeModal();
+  window.scrollTo(0,0);
+  const t={inicio:"Notary House Negócios Imobiliários | Imóveis à venda e administração em São Paulo desde 1987",imoveis:"Imóveis à venda e para alugar | Notary House",servicos:"Serviços | Notary House",juridico:"Jurídico imobiliário | Notary House",proprietarios:"Para proprietários | Notary House",sobre:"Sobre nós | Notary House",equipe:"Equipe | Notary House",contato:"Contato | Notary House"};
+  document.title=t[v];
+}
+addEventListener("hashchange",()=>{rota();setTimeout(()=>window.scrollTo(0,0),0)});
+rota();
 </script>
 </body>
 </html>
