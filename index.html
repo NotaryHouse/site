@@ -617,7 +617,7 @@ async function carregar(){
       const d = await fetch(CONFIG.CRM_URL+"?acao=imoveis").then(r=>r.json());
       IMOVEIS = (d.imoveis||[]).filter(i=>String(i.status||"Disponível").toLowerCase().startsWith("dispon"));
     } else {
-      IMOVEIS = await fetch("imoveis.json").then(r=>r.json());
+      IMOVEIS = await fetch("imoveis.json",{cache:"no-cache"}).then(r=>r.json());
     }
   }catch(e){ IMOVEIS = []; }
   const uniq = k => [...new Set(IMOVEIS.map(i=>i[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR"));
