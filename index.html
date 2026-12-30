@@ -207,8 +207,20 @@ nav.main a:hover,nav.main a.ativo{border-color:var(--gold);color:var(--gold-d)}
 .num b{display:block;font:500 clamp(46px,5vw,64px)/1 var(--serif);color:var(--gold-l)}
 .num span{display:block;margin-top:10px;font:500 12px/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#c7cfdb}
 @media(max-width:760px){.nums .wrap{grid-template-columns:1fr;gap:30px}}
+.nums .wrap.ref{display:block;text-align:center;max-width:860px;padding-top:84px;padding-bottom:6px}
+.ref .kicker{color:var(--gold-l)}
+.ref h2{color:#fff;font-size:clamp(32px,4vw,50px);font-weight:500;margin-bottom:20px}
+.ref h2 em{font-style:normal;color:var(--gold-l)}
+.ref p{color:#d4dbe6;font-size:17px;font-weight:300;line-height:1.75}
+.ref-line{width:64px;height:1px;background:var(--gold);margin:34px auto 0}
 </style>
 <section class="nums" data-v="inicio quem-somos">
+  <div class="wrap ref">
+    <span class="kicker">Referência no mercado imobiliário</span>
+    <h2>Há <em id="nAnos2">39</em> anos, cuidando do patrimônio de quem confia em nós.</h2>
+    <p>Desde 1987, administramos imóveis e conduzimos negócios imobiliários em São Paulo com a mesma seriedade do primeiro dia. Uma reputação construída contrato a contrato, família a família — para que você compre, venda, alugue ou entregue seu imóvel aos nossos cuidados com a tranquilidade de estar em boas mãos.</p>
+    <div class="ref-line"></div>
+  </div>
   <div class="wrap">
     <div class="num"><b id="nAnos">39</b><span>anos de mercado</span></div>
     <div class="num"><b>25+</b><span>anos de advocacia imobiliária</span></div>
@@ -784,6 +796,7 @@ $("burger").addEventListener("click",()=>$("hdr").classList.toggle("open"));
 addEventListener("scroll",()=>$("hdr").classList.toggle("small",scrollY>40),{passive:true});
 $("ano").textContent=new Date().getFullYear();
 $("nAnos").textContent=new Date().getFullYear()-1987;
+$("nAnos2").textContent=new Date().getFullYear()-1987;
 rota();
 carregar();
 }
